@@ -1,0 +1,1 @@
+[How to run tests directly from the command line](https://developer.android.com/studio/test/command-line)
