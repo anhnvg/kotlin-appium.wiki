@@ -1,0 +1,1 @@
+When running on a CI, I need to start the emulators (or devices) automatically 
